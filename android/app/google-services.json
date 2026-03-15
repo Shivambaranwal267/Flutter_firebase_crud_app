@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512239780429",
+    "project_id": "test-bloc-app",
+    "storage_bucket": "test-bloc-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512239780429:android:6258864a83db379a0e1204",
+        "android_client_info": {
+          "package_name": "com.example.flutter_bloc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxRq4vbXgbiDJtuCjanj19InVEw9J5Fnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
